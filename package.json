@@ -1,0 +1,26 @@
+{
+  "name": "renduSql-exercices",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ex1": "tsx exercice-01-recherche-document/index.ts",
+    "ex2": "tsx exercice-02-tableaux-elemmatch/index.ts",
+    "ex3": "tsx exercice-03-update-imbrique/index.ts",
+    "ex4": "tsx exercice-04-index/index.ts",
+    "ex5": "tsx exercice-05-filtrer-projeter/index.ts",
+    "ex6": "tsx exercice-06-ca-categorie/index.ts",
+    "ex7": "tsx exercice-07-top-produits/index.ts",
+    "ex8": "tsx exercice-08-structures-valkey/index.ts",
+    "ex9": "tsx exercice-09-pubsub/index.ts",
+    "ex10": "tsx exercice-10-stream/index.ts"
+  },
+  "dependencies": {
+    "mongodb": "^7.6.0",
+    "@valkey/valkey-glide": "^2.5.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.13",
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.0"
+  }
+}
